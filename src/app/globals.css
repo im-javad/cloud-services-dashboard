@@ -1,26 +1,148 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --color-background: #ffffff;
+    --color-foreground: #000000;
+    --color-card: #f9fafb;
+    --color-card-foreground: #111827;
+    --color-primary: #3b82f6;
+    --color-primary-foreground: #ffffff;
+    --color-secondary: #e5e7eb;
+    --color-secondary-foreground: #374151;
+    --color-muted: #f3f4f6;
+    --color-muted-foreground: #6b7280;
+    --color-accent: #60a5fa;
+    --color-accent-foreground: #1e3a8a;
+    --color-border: #e5e7eb;
+    --color-ring: #93c5fd;
+  }
+
+  [data-theme="dark"] {
+    --color-background: #030712;
+    --color-foreground: #f9fafb;
+    --color-card: #111827;
+    --color-card-foreground: #f9fafb;
+    --color-primary: #60a5fa;
+    --color-primary-foreground: #030712;
+    --color-secondary: #374151;
+    --color-secondary-foreground: #f9fafb;
+    --color-muted: #1f2937;
+    --color-muted-foreground: #9ca3af;
+    --color-accent: #93c5fd;
+    --color-accent-foreground: #dbeafe;
+    --color-border: #374151;
+    --color-ring: #60a5fa;
   }
 }
 
+html {
+  @apply antialiased;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-[--color-background] text-[--color-foreground];
+  @apply transition-colors duration-300;
+}
+
+@layer utilities {
+  .bg-card {
+    @apply bg-[--color-card];
+  }
+
+  .text-card-foreground {
+    @apply text-[--color-card-foreground];
+  }
+
+  .border-default {
+    @apply border-[--color-border];
+  }
+
+  .bg-primary {
+    @apply bg-[--color-primary];
+  }
+
+  .text-primary {
+    @apply text-[--color-primary];
+  }
+
+  .text-primary-foreground {
+    @apply text-[--color-primary-foreground];
+  }
+
+  .bg-secondary {
+    @apply bg-[--color-secondary];
+  }
+
+  .text-secondary-foreground {
+    @apply text-[--color-secondary-foreground];
+  }
+
+  .bg-muted {
+    @apply bg-[--color-muted];
+  }
+
+  .text-muted-foreground {
+    @apply text-[--color-muted-foreground];
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thumb-muted {
+    scrollbar-color: var(--color-muted) transparent;
+  }
+
+  .scrollbar-track-background {
+    scrollbar-track-color: var(--color-background);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: var(--color-muted);
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: var(--color-muted-foreground);
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slide-in-right {
+    from {
+      opacity: 0;
+      transform: translateX(100%);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+  }
+
+  .animate-slide-in-right {
+    animation: slide-in-right 0.3s ease-out;
+  }
 }
