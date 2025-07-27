@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ThemeToggle } from "@/shared/molecules/ThemeToggle";
 import { SidebarNav } from "@/core/constants/SidebarNav";
+import { useAuthStore } from "@/features/auth/store/authStore";
 
 interface SidebarProps {
   onClose?: () => void;
@@ -11,12 +12,10 @@ interface SidebarProps {
 
 export default function Sidebar({ onClose }: SidebarProps) {
   const pathname = usePathname();
-  const user = {
-    name: "Javad",
-    username: "Jadidi",
-  };
+  const { user, logout } = useAuthStore();
 
   const handleLogout = () => {
+    logout();
     onClose?.();
   };
 

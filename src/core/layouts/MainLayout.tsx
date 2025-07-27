@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Sidebar from "@/shared/organisms/Sidebar";
-import { MainLayoutProps } from "@/core/types/Layouts.type";
+import { MainLayoutProps } from "@/core/types/lauouts.type";
 
 export const MainLayout: React.FC<MainLayoutProps> = ({ children, title }) => {
   const [sidebarOpen, setSidebarOpen] = useState(false);

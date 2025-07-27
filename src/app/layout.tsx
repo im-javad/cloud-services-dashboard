@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/core/providers/ui/ThemeProvider";
-import { MainLayout } from "@/core/layouts/MainLayout";
+import { LayoutProvider } from "@/core/providers/ui/LayoutProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ const RootLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeProvider>
-          <MainLayout>{children}</MainLayout>
+          <LayoutProvider>{children}</LayoutProvider>
         </ThemeProvider>
       </body>
     </html>
