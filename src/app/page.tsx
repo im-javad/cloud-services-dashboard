@@ -1,5 +1,5 @@
-const Home: React.FC = () => {
-  return <div>Hello Friend</div>;
+const Dashboard: React.FC = () => {
+  return <div>Dashboard Page</div>;
 };
 
-export default Home;
+export default Dashboard;
