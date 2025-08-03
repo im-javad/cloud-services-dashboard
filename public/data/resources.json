@@ -1,0 +1,237 @@
+{
+  "resources": [
+    {
+      "id": "db-primary",
+      "name": "Primary Database",
+      "type": "database",
+      "category": "PostgreSQL",
+      "total": 1000,
+      "allocated": 750,
+      "unit": "GB",
+      "status": "healthy",
+      "location": "us-east-1",
+      "cost": 285.5,
+      "performance": {
+        "cpu": 65.2,
+        "memory": 78.5,
+        "iops": 2500
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 302},
+        { "time": "04:00", "value": 603},
+        { "time": "08:00", "value": 745 },
+        { "time": "12:00", "value": 260 },
+        { "time": "16:00", "value": 950 },
+        { "time": "20:00", "value": 550 }
+      ],
+      "lastUpdated": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "db-replica",
+      "name": "Read Replica Database",
+      "type": "database",
+      "category": "PostgreSQL",
+      "total": 500,
+      "allocated": 320,
+      "unit": "GB",
+      "status": "healthy",
+      "location": "us-west-2",
+      "cost": 142.75,
+      "performance": {
+        "cpu": 45.8,
+        "memory": 62.3,
+        "iops": 1800
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 210 },
+        { "time": "04:00", "value": 515 },
+        { "time": "08:00", "value": 318 },
+        { "time": "12:00", "value": 425 },
+        { "time": "16:00", "value": 120 },
+        { "time": "20:00", "value": 820 }
+      ],
+      "lastUpdated": "2024-01-15T10:28:00Z"
+    },
+    {
+      "id": "net-primary",
+      "name": "Primary Network",
+      "type": "network",
+      "category": "Bandwidth",
+      "total": 10000,
+      "allocated": 8500,
+      "unit": "Mbps",
+      "status": "warning",
+      "location": "Global",
+      "cost": 450.0,
+      "performance": {
+        "latency": 12.5,
+        "packetLoss": 0.02,
+        "uptime": 99.98
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 7800 },
+        { "time": "04:00", "value": 8200 },
+        { "time": "08:00", "value": 8400 },
+        { "time": "12:00", "value": 8600 },
+        { "time": "16:00", "value": 8500 },
+        { "time": "20:00", "value": 8500 }
+      ],
+      "lastUpdated": "2024-01-15T10:31:00Z"
+    },
+    {
+      "id": "net-backup",
+      "name": "Backup Network",
+      "type": "network",
+      "category": "Bandwidth",
+      "total": 5000,
+      "allocated": 2200,
+      "unit": "Mbps",
+      "status": "healthy",
+      "location": "Global",
+      "cost": 225.0,
+      "performance": {
+        "latency": 15.2,
+        "packetLoss": 0.01,
+        "uptime": 99.95
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 2000 },
+        { "time": "04:00", "value": 2100 },
+        { "time": "08:00", "value": 2150 },
+        { "time": "12:00", "value": 2250 },
+        { "time": "16:00", "value": 2200 },
+        { "time": "20:00", "value": 2200 }
+      ],
+      "lastUpdated": "2024-01-15T10:29:00Z"
+    },
+    {
+      "id": "storage-ssd",
+      "name": "SSD Storage Pool",
+      "type": "storage",
+      "category": "SSD",
+      "total": 5000,
+      "allocated": 4750,
+      "unit": "GB",
+      "status": "critical",
+      "location": "us-east-1",
+      "cost": 950.0,
+      "performance": {
+        "readSpeed": 3500,
+        "writeSpeed": 3200,
+        "iops": 75000
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 2100 },
+        { "time": "04:00", "value": 4600 },
+        { "time": "08:00", "value": 5700 },
+        { "time": "12:00", "value": 3780 },
+        { "time": "16:00", "value": 4750 },
+        { "time": "20:00", "value": 4750 }
+      ],
+      "lastUpdated": "2024-01-15T10:35:00Z"
+    },
+    {
+      "id": "storage-hdd",
+      "name": "HDD Storage Pool",
+      "type": "storage",
+      "category": "HDD",
+      "total": 20000,
+      "allocated": 12500,
+      "unit": "GB",
+      "status": "healthy",
+      "location": "us-west-2",
+      "cost": 400.0,
+      "performance": {
+        "readSpeed": 150,
+        "writeSpeed": 120,
+        "iops": 500
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 12000 },
+        { "time": "04:00", "value": 12200 },
+        { "time": "08:00", "value": 12350 },
+        { "time": "12:00", "value": 12550 },
+        { "time": "16:00", "value": 12500 },
+        { "time": "20:00", "value": 12500 }
+      ],
+      "lastUpdated": "2024-01-15T10:32:00Z"
+    },
+    {
+      "id": "storage-archive",
+      "name": "Archive Storage",
+      "type": "storage",
+      "category": "Archive",
+      "total": 100000,
+      "allocated": 45000,
+      "unit": "GB",
+      "status": "healthy",
+      "location": "Global",
+      "cost": 135.0,
+      "performance": {
+        "readSpeed": 25,
+        "writeSpeed": 15,
+        "iops": 50
+      },
+      "usageHistory": [
+        { "time": "00:00", "value": 44500 },
+        { "time": "04:00", "value": 34700 },
+        { "time": "08:00", "value": 84850 },
+        { "time": "12:00", "value": 15100 },
+        { "time": "16:00", "value": 95000 },
+        { "time": "20:00", "value": 65000 }
+      ],
+      "lastUpdated": "2024-01-15T10:25:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-001",
+      "resourceId": "storage-ssd",
+      "resourceName": "SSD Storage Pool",
+      "type": "critical",
+      "level": "high",
+      "message": "Storage usage is at 95% capacity. Immediate action required.",
+      "threshold": 95,
+      "currentValue": 95,
+      "timestamp": "2024-01-15T10:35:00Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert-002",
+      "resourceId": "net-primary",
+      "resourceName": "Primary Network",
+      "type": "warning",
+      "level": "medium",
+      "message": "Network bandwidth usage exceeds 80% threshold.",
+      "threshold": 80,
+      "currentValue": 85,
+      "timestamp": "2024-01-15T10:31:00Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert-003",
+      "resourceId": "db-primary",
+      "resourceName": "Primary Database",
+      "type": "info",
+      "level": "low",
+      "message": "Database performance is optimal.",
+      "threshold": 70,
+      "currentValue": 75,
+      "timestamp": "2024-01-15T10:30:00Z",
+      "acknowledged": true
+    }
+  ],
+  "summary": {
+    "totalResources": 7,
+    "healthyResources": 5,
+    "warningResources": 1,
+    "criticalResources": 1,
+    "totalCost": 2588.25,
+    "totalAlerts": 2,
+    "utilizationByType": {
+      "database": 67.5,
+      "network": 71.4,
+      "storage": 62.2
+    }
+  }
+}
