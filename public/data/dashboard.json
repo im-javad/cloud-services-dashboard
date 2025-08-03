@@ -1,0 +1,128 @@
+{
+  "overview": {
+    "totalServers": 10,
+    "activeServers": 6,
+    "inactiveServers": 2,
+    "maintenanceServers": 1,
+    "errorServers": 1,
+    "totalCpu": 48.2,
+    "totalMemory": 56.7,
+    "totalStorage": 58.9,
+    "totalUptime": 99.2
+  },
+  "metrics": {
+    "cpu": [
+      { "time": "00:00", "value": 42.5 },
+      { "time": "01:00", "value": 18.2 },
+      { "time": "02:00", "value": 65.8 },
+      { "time": "03:00", "value": 41.3 },
+      { "time": "04:00", "value": 25.9 },
+      { "time": "05:00", "value": 32.1 },
+      { "time": "06:00", "value": 98.7 },
+      { "time": "07:00", "value": 15.3 },
+      { "time": "08:00", "value": 62.8 },
+      { "time": "09:00", "value": 38.4 },
+      { "time": "10:00", "value": 18.2 }
+    ],
+    "memory": [
+      { "time": "00:00", "value": 12.1 },
+      { "time": "01:00", "value": 49.3 },
+      { "time": "02:00", "value": 47.8 },
+      { "time": "03:00", "value": 11.2 },
+      { "time": "04:00", "value": 95.7 },
+      { "time": "05:00", "value": 19.8 },
+      { "time": "06:00", "value": 23.2 },
+      { "time": "07:00", "value": 28.9 },
+      { "time": "08:00", "value": 35.4 },
+      { "time": "09:00", "value": 81.7 },
+      { "time": "10:00", "value": 26.7 }
+    ],
+    "storage": [
+      { "time": "00:00", "value": 15.2 },
+      { "time": "01:00", "value": 95.8 },
+      { "time": "02:00", "value": 36.1 },
+      { "time": "03:00", "value": 56.7 },
+      { "time": "04:00", "value": 87.3 },
+      { "time": "05:00", "value": 27.8 },
+      { "time": "06:00", "value": 38.2 },
+      { "time": "07:00", "value": 18.5 },
+      { "time": "08:00", "value": 12.7 },
+      { "time": "09:00", "value": 28.8 },
+      { "time": "10:00", "value": 68.9 }
+    ],
+    "network": [
+      { "time": "00:00", "in": 1240, "out": 2380 },
+      { "time": "01:00", "in": 980, "out": 1850 },
+      { "time": "02:00", "in": 760, "out": 1420 },
+      { "time": "03:00", "in": 890, "out": 1680 },
+      { "time": "04:00", "in": 1150, "out": 2100 },
+      { "time": "05:00", "in": 1420, "out": 2680 },
+      { "time": "06:00", "in": 1780, "out": 3350 },
+      { "time": "07:00", "in": 2150, "out": 4020 },
+      { "time": "08:00", "in": 2480, "out": 4650 },
+      { "time": "09:00", "in": 2180, "out": 4100 },
+      { "time": "10:00", "in": 1920, "out": 3600 }
+    ]
+  },
+  "activities": [
+    {
+      "id": "act-001",
+      "type": "server_start",
+      "serverId": "srv-001",
+      "serverName": "Web Server 01",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "description": "Server started successfully"
+    },
+    {
+      "id": "act-002",
+      "type": "alert",
+      "serverId": "srv-006",
+      "serverName": "File Server 01",
+      "timestamp": "2024-01-15T07:20:00Z",
+      "description": "Disk space critical - 95% full"
+    },
+    {
+      "id": "act-003",
+      "type": "maintenance",
+      "serverId": "srv-004",
+      "serverName": "Load Balancer 01",
+      "timestamp": "2024-01-15T08:15:00Z",
+      "description": "Maintenance mode activated"
+    },
+    {
+      "id": "act-004",
+      "type": "backup",
+      "serverId": "srv-008",
+      "serverName": "Backup Server 01",
+      "timestamp": "2024-01-15T06:00:00Z",
+      "description": "Scheduled backup completed"
+    },
+    {
+      "id": "act-005",
+      "type": "deployment",
+      "serverId": "srv-010",
+      "serverName": "Development Server 01",
+      "timestamp": "2024-01-15T10:36:00Z",
+      "description": "Code deployment successful"
+    },
+    {
+      "id": "act-006",
+      "type": "security_scan",
+      "serverId": "srv-009",
+      "serverName": "Security Server 01",
+      "timestamp": "2024-01-15T10:34:00Z",
+      "description": "Threat scan completed - no issues found"
+    }
+  ],
+  "regions": [
+    { "name": "us-east-1", "servers": 2, "status": "healthy" },
+    { "name": "us-west-1", "servers": 1, "status": "healthy" },
+    { "name": "us-west-2", "servers": 1, "status": "warning" },
+    { "name": "eu-central-1", "servers": 1, "status": "healthy" },
+    { "name": "eu-west-1", "servers": 1, "status": "error" },
+    { "name": "eu-north-1", "servers": 1, "status": "healthy" },
+    { "name": "ap-southeast-1", "servers": 1, "status": "maintenance" },
+    { "name": "ap-northeast-1", "servers": 1, "status": "healthy" },
+    { "name": "us-central-1", "servers": 1, "status": "healthy" }
+  ]
+}

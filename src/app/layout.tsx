@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
-import "./globals.css";
 import { Inter } from "next/font/google";
+import { ThemeProvider } from "@/core/providers/ui/ThemeProvider";
+import { LayoutProvider } from "@/core/providers/ui/LayoutProvider";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Cloud Services Dashboard",
@@ -12,7 +14,11 @@ const inter = Inter({ subsets: ["latin"] });
 const RootLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        <ThemeProvider>
+          <LayoutProvider>{children}</LayoutProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 };
